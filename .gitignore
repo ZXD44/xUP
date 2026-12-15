@@ -1,0 +1,6 @@
+# Temporary / state / test artifacts
+*.tmp
+*.log
+.xup-state/
+Source/tests/uai portable */
+ai-ultimate-tests-*/

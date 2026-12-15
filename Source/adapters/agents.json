@@ -1,0 +1,919 @@
+[
+  {
+    "id": "codex",
+    "source": "https://learn.chatgpt.com/docs/build-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.codex/AGENTS.md",
+      "project": "AGENTS.md"
+    },
+    "mcp": {
+      "project": ".codex/config.toml",
+      "format": "toml-mcp-servers"
+    }
+  },
+  {
+    "id": "claude-code",
+    "source": "https://code.claude.com/docs/en/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.claude/skills",
+      "project": ".claude/skills"
+    },
+    "rules": {
+      "global": "$HOME/.claude/CLAUDE.md",
+      "project": "CLAUDE.md"
+    },
+    "mcp": {
+      "project": ".mcp.json",
+      "format": "json-mcpServers"
+    }
+  },
+  {
+    "id": "gemini-cli",
+    "source": "https://geminicli.com/docs/cli/skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.gemini/skills",
+      "project": ".gemini/skills"
+    },
+    "rules": {
+      "global": "$HOME/.gemini/GEMINI.md",
+      "project": "GEMINI.md"
+    }
+  },
+  {
+    "id": "opencode",
+    "source": "https://opencode.ai/docs/skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": "plugins",
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.config/opencode/skills",
+      "project": ".opencode/skills"
+    },
+    "rules": {
+      "global": "$HOME/.config/opencode/AGENTS.md",
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "copilot-cli",
+    "source": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.copilot/skills",
+      "project": ".github/skills"
+    },
+    "rules": {
+      "global": "$HOME/.copilot/copilot-instructions.md",
+      "project": ".github/copilot-instructions.md"
+    }
+  },
+  {
+    "id": "cursor-cli",
+    "source": "https://docs.grok.com/build/agents-window/help/customization/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.cursor/skills",
+      "project": ".cursor/skills"
+    },
+    "rules": {
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "qwen-code",
+    "source": "https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.qwen/skills",
+      "project": ".qwen/skills"
+    },
+    "rules": {
+      "global": "$HOME/.qwen/QWEN.md",
+      "project": "QWEN.md"
+    }
+  },
+  {
+    "id": "aider",
+    "source": "https://aider.chat/docs/usage/conventions.html",
+    "capabilities": {
+      "skills": false,
+      "mcp": null,
+      "hooks": null,
+      "rules": "manual-context"
+    }
+  },
+  {
+    "id": "goose",
+    "source": "https://goose-docs.ai/docs/guides/context-engineering/using-skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": "plugins",
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "project": ".goosehints"
+    }
+  },
+  {
+    "id": "amazon-q",
+    "source": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "kiro-cli",
+    "source": "https://kiro.dev/docs/cli/chat/configuration/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.kiro/skills",
+      "project": ".kiro/skills"
+    },
+    "rules": {
+      "project": "AGENTS.md",
+      "global": "$HOME/.kiro/steering/AGENTS.md"
+    },
+    "mcp": {
+      "project": ".kiro/settings/mcp.json",
+      "format": "json-mcpServers-url"
+    }
+  },
+  {
+    "id": "amp",
+    "source": "https://ampcode.com/docs",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": "plugins",
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.config/amp/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.config/amp/AGENTS.md",
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "cline-cli",
+    "source": "https://docs.cline.bot/customization/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.cline/skills",
+      "project": ".cline/skills"
+    },
+    "rules": {
+      "project": ".cline/rules/universal-agent-rules.md"
+    }
+  },
+  {
+    "id": "kilo-cli",
+    "source": "https://kilo.ai/docs/customize/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": "plugins",
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.kilo/skills",
+      "project": ".kilo/skills"
+    },
+    "rules": {
+      "global": "$HOME/.config/kilo/AGENTS.md",
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "pi",
+    "source": "https://github.com/earendil-works/pi/tree/main/packages/coding-agent",
+    "capabilities": {
+      "skills": true,
+      "mcp": "extensions",
+      "hooks": "extensions",
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.pi/agent/skills",
+      "project": ".pi/skills"
+    },
+    "rules": {
+      "global": "$HOME/.pi/agent/AGENTS.md",
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "antigravity-cli",
+    "source": "https://antigravity.google/docs/skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.gemini/config/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.gemini/AGENTS.md",
+      "project": "AGENTS.md"
+    },
+    "mcp": {
+      "project": ".agents/mcp_config.json",
+      "format": "json-mcpServers-url"
+    },
+    "aliases": [
+      "agy"
+    ]
+  },
+  {
+    "id": "vscode",
+    "source": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.copilot/skills",
+      "project": ".github/skills"
+    },
+    "rules": {
+      "project": ".github/copilot-instructions.md"
+    },
+    "mcp": {
+      "project": ".mcp.json",
+      "format": "json-mcpServers"
+    }
+  },
+  {
+    "id": "cursor",
+    "source": "https://docs.grok.com/build/agents-window/help/customization/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.cursor/skills",
+      "project": ".cursor/skills"
+    },
+    "rules": {
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "windsurf",
+    "source": "https://devin.ai/download",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "antigravity",
+    "source": "https://antigravity.google/docs/skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.gemini/config/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.gemini/AGENTS.md",
+      "project": "AGENTS.md"
+    },
+    "mcp": {
+      "project": ".agents/mcp_config.json",
+      "format": "json-mcpServers-url"
+    }
+  },
+  {
+    "id": "kiro",
+    "source": "https://kiro.dev/docs/how-kiro-works/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.kiro/skills",
+      "project": ".kiro/skills"
+    },
+    "rules": {
+      "project": "AGENTS.md",
+      "global": "$HOME/.kiro/steering/AGENTS.md"
+    },
+    "mcp": {
+      "project": ".kiro/settings/mcp.json",
+      "format": "json-mcpServers-url"
+    }
+  },
+  {
+    "id": "trae",
+    "source": "https://www.trae.ai/download",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "zed",
+    "source": "https://zed.dev/docs/ai/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": null,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "jetbrains-ai",
+    "source": "https://www.jetbrains.com/help/ai-assistant/agent-skills.html",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "project": ".agents/skills"
+    }
+  },
+  {
+    "id": "copilot-vscode",
+    "source": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.copilot/skills",
+      "project": ".github/skills"
+    },
+    "rules": {
+      "project": ".github/copilot-instructions.md"
+    },
+    "mcp": {
+      "project": ".mcp.json",
+      "format": "json-mcpServers"
+    }
+  },
+  {
+    "id": "cline-vscode",
+    "source": "https://docs.cline.bot/customization/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.cline/skills",
+      "project": ".cline/skills"
+    },
+    "rules": {
+      "project": ".cline/rules/universal-agent-rules.md"
+    }
+  },
+  {
+    "id": "roo-vscode",
+    "source": "https://github.com/RooCodeInc/Roo-Code",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "kilo-vscode",
+    "source": "https://kilo.ai/docs/customize/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": "plugins",
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.kilo/skills",
+      "project": ".kilo/skills"
+    },
+    "rules": {
+      "global": "$HOME/.config/kilo/AGENTS.md",
+      "project": "AGENTS.md"
+    }
+  },
+  {
+    "id": "continue-vscode",
+    "source": "https://docs.continue.dev/customize/deep-dives/rules",
+    "capabilities": {
+      "skills": null,
+      "mcp": true,
+      "hooks": null,
+      "rules": true
+    }
+  },
+  {
+    "id": "codex-vscode",
+    "source": "https://learn.chatgpt.com/docs/build-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.codex/AGENTS.md",
+      "project": "AGENTS.md"
+    },
+    "mcp": {
+      "project": ".codex/config.toml",
+      "format": "toml-mcp-servers"
+    }
+  },
+  {
+    "id": "antigravity-ide",
+    "source": "https://antigravity.google/docs/skills/",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.gemini/config/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.gemini/AGENTS.md",
+      "project": "AGENTS.md"
+    },
+    "mcp": {
+      "project": ".agents/mcp_config.json",
+      "format": "json-mcpServers-url"
+    }
+  },
+  {
+    "id": "codex-desktop",
+    "source": "https://learn.chatgpt.com/docs/build-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills",
+      "project": ".agents/skills"
+    },
+    "rules": {
+      "global": "$HOME/.codex/AGENTS.md",
+      "project": "AGENTS.md"
+    },
+    "mcp": {
+      "project": ".codex/config.toml",
+      "format": "toml-mcp-servers"
+    }
+  },
+  {
+    "id": "vscode-insiders",
+    "source": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.copilot/skills",
+      "project": ".github/skills"
+    },
+    "rules": {
+      "project": ".github/copilot-instructions.md"
+    },
+    "mcp": {
+      "project": ".mcp.json",
+      "format": "json-mcpServers"
+    }
+  },
+  {
+    "id": "vscodium",
+    "source": "https://github.com/VSCodium/vscodium",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "neovim",
+    "source": "https://github.com/neovim/neovim",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "sublime-text",
+    "source": "https://www.sublimetext.com/docs/command_line.html",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "visual-studio",
+    "source": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-skills?view=visualstudio",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "global": "$HOME/.copilot/skills",
+      "project": ".github/skills"
+    }
+  },
+  {
+    "id": "intellij-idea",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "pycharm",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "webstorm",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "phpstorm",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "rider",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "goland",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "clion",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "datagrip",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "rubymine",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "rustrover",
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "junie-cli",
+    "source": "https://junie.jetbrains.com/docs/agent-skills.html",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "global": "$HOME/.junie/skills",
+      "project": ".junie/skills"
+    }
+  },
+  {
+    "id": "mistral-vibe",
+    "source": "https://docs.mistral.ai/vibe/code/cli/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "global": "$HOME/.vibe/skills",
+      "project": ".vibe/skills"
+    }
+  },
+  {
+    "id": "claude-vscode",
+    "source": "https://code.claude.com/docs/en/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.claude/skills",
+      "project": ".claude/skills"
+    },
+    "rules": {
+      "global": "$HOME/.claude/CLAUDE.md",
+      "project": "CLAUDE.md"
+    },
+    "mcp": {
+      "project": ".mcp.json",
+      "format": "json-mcpServers"
+    }
+  },
+  {
+    "id": "copilot-chat-vscode",
+    "source": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": true,
+      "hooks": true,
+      "rules": true
+    },
+    "skills": {
+      "global": "$HOME/.copilot/skills",
+      "project": ".github/skills"
+    },
+    "rules": {
+      "project": ".github/copilot-instructions.md"
+    },
+    "mcp": {
+      "project": ".mcp.json",
+      "format": "json-mcpServers"
+    }
+  },
+  {
+    "id": "amazon-q-vscode",
+    "source": "https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "gemini-vscode",
+    "source": "https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "hermes",
+    "source": "https://hermesagent.com/docs/user-guide/features/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "global": "$HOME/.hermes/skills"
+    }
+  },
+  {
+    "id": "openclaw",
+    "source": "https://docs.openclaw.ai/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills"
+    }
+  },
+  {
+    "id": "devin",
+    "source": "https://docs.windsurf.com/windsurf/cascade/skills",
+    "capabilities": {
+      "skills": true,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    },
+    "skills": {
+      "global": "$HOME/.agents/skills"
+    }
+  },
+  {
+    "id": "android-studio",
+    "source": "https://developer.android.com/studio",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "eclipse",
+    "source": "https://www.eclipse.org/ide/",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "netbeans",
+    "source": "https://netbeans.apache.org/",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "notepad-plus-plus",
+    "source": "https://notepad-plus-plus.org/",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "helix",
+    "source": "https://helix-editor.com/",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  },
+  {
+    "id": "lapce",
+    "source": "https://lapce.dev/",
+    "capabilities": {
+      "skills": null,
+      "mcp": null,
+      "hooks": null,
+      "rules": null
+    }
+  }
+]

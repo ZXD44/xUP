@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "codex",
+    "name": "OpenAI Codex CLI",
+    "category": "Agents",
+    "commands": [
+      "codex"
+    ],
+    "source": "https://github.com/openai/codex",
+    "windows": {
+      "kind": "winget",
+      "package": "OpenAI.Codex"
+    },
+    "wsl": {
+      "kind": "npm",
+      "package": "@openai/codex",
+      "version": "0.177.4"
+    },
+    "wslDependencies": [
+      "node"
+    ],
+    "minNode": 16,
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenAI/Codex",
+    "detectPaths": [
+      "%APPDATA%\\npm\\codex.cmd"
+    ],
+    "displayNames": [
+      "OpenAI Codex CLI",
+      "Codex CLI"
+    ]
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "category": "Agents",
+    "commands": [
+      "claude"
+    ],
+    "source": "https://code.claude.com/docs/en/setup",
+    "windows": {
+      "kind": "winget",
+      "package": "Anthropic.ClaudeCode"
+    },
+    "detectPaths": [
+      "%USERPROFILE%\\.local\\bin\\claude.exe"
+    ],
+    "displayNames": [
+      "Claude Code",
+      "Anthropic Claude Code"
+    ]
+  },
+  {
+    "id": "gemini-cli",
+    "name": "Gemini CLI (legacy)",
+    "category": "Agents",
+    "commands": [
+      "gemini"
+    ],
+    "source": "https://geminicli.com/",
+    "detectPaths": [
+      "%APPDATA%\\npm\\gemini.cmd"
+    ]
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "category": "Agents",
+    "commands": [
+      "opencode"
+    ],
+    "source": "https://opencode.ai/docs/",
+    "detectPaths": [
+      "%APPDATA%\\npm\\opencode.cmd"
+    ]
+  },
+  {
+    "id": "copilot-cli",
+    "name": "GitHub Copilot CLI",
+    "category": "Agents",
+    "commands": [
+      "copilot"
+    ],
+    "source": "https://docs.github.com/en/copilot/get-started/cli-quickstart",
+    "windows": {
+      "kind": "winget",
+      "package": "GitHub.Copilot"
+    },
+    "detectPaths": [
+      "%APPDATA%\\npm\\copilot.cmd"
+    ],
+    "displayNames": [
+      "GitHub Copilot CLI"
+    ]
+  },
+  {
+    "id": "cursor-cli",
+    "name": "Cursor CLI / Grok Build terminal",
+    "category": "Agents",
+    "commands": [
+      "cursor-agent",
+      "grok"
+    ],
+    "source": "https://docs.grok.com/build/overview",
+    "detectPaths": [
+      "%USERPROFILE%\\.local\\bin\\cursor-agent.exe",
+      "%LOCALAPPDATA%\\cursor-agent\\cursor-agent.exe"
+    ]
+  },
+  {
+    "id": "qwen-code",
+    "name": "Qwen Code",
+    "category": "Agents",
+    "commands": [
+      "qwen"
+    ],
+    "source": "https://github.com/QwenLM/qwen-code",
+    "detectPaths": [
+      "%APPDATA%\\npm\\qwen.cmd"
+    ]
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "category": "Agents",
+    "commands": [
+      "aider"
+    ],
+    "source": "https://aider.chat/docs/install.html"
+  },
+  {
+    "id": "goose",
+    "name": "Goose CLI",
+    "category": "Agents",
+    "commands": [
+      "goose"
+    ],
+    "source": "https://goose-docs.ai/docs/getting-started/installation/"
+  },
+  {
+    "id": "amazon-q",
+    "name": "Amazon Q Developer CLI (legacy)",
+    "category": "Agents",
+    "commands": [
+      "q"
+    ],
+    "source": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/what-is.html"
+  },
+  {
+    "id": "kiro-cli",
+    "name": "Kiro CLI",
+    "category": "Agents",
+    "commands": [
+      "kiro-cli"
+    ],
+    "source": "https://kiro.dev/downloads/"
+  },
+  {
+    "id": "amp",
+    "name": "Amp",
+    "category": "Agents",
+    "commands": [
+      "amp"
+    ],
+    "source": "https://ampcode.com/docs",
+    "detectPaths": [
+      "%APPDATA%\\npm\\amp.cmd"
+    ]
+  },
+  {
+    "id": "cline-cli",
+    "name": "Cline CLI",
+    "category": "Agents",
+    "commands": [
+      "cline"
+    ],
+    "source": "https://docs.cline.bot/usage/cli-overview",
+    "windows": {
+      "kind": "npm",
+      "package": "cline",
+      "version": "3.0.76"
+    },
+    "wsl": {
+      "kind": "npm",
+      "package": "cline",
+      "version": "3.0.76"
+    },
+    "dependencies": [
+      "node"
+    ],
+    "minNode": 20,
+    "packageSource": "https://github.com/cline/cline/releases/tag/cli-v3.0.76",
+    "detectPaths": [
+      "%APPDATA%\\npm\\cline.cmd"
+    ]
+  },
+  {
+    "id": "kilo-cli",
+    "name": "Kilo Code CLI",
+    "category": "Agents",
+    "commands": [
+      "kilo"
+    ],
+    "source": "https://github.com/Kilo-Org/kilocode",
+    "detectPaths": [
+      "%APPDATA%\\npm\\kilo.cmd"
+    ]
+  },
+  {
+    "id": "pi",
+    "name": "Pi Coding Agent",
+    "category": "Agents",
+    "commands": [
+      "pi"
+    ],
+    "source": "https://github.com/earendil-works/pi",
+    "windows": {
+      "kind": "npm",
+      "package": "@earendil-works/pi-coding-agent",
+      "version": "1.10.0"
+    },
+    "wsl": {
+      "kind": "npm",
+      "package": "@earendil-works/pi-coding-agent",
+      "version": "1.10.0"
+    },
+    "dependencies": [
+      "node"
+    ],
+    "minNode": 22,
+    "minNodeVersion": "22.19.0",
+    "detectPaths": [
+      "%APPDATA%\\npm\\pi.cmd"
+    ]
+  },
+  {
+    "id": "antigravity-cli",
+    "name": "Google Antigravity CLI (agy)",
+    "category": "Agents",
+    "commands": [
+      "agy"
+    ],
+    "source": "https://antigravity.google/docs/install/?tab=cli",
+    "windows": {
+      "kind": "winget",
+      "package": "Google.AntigravityCLI"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/AntigravityCLI",
+    "displayNames": [
+      "Google Antigravity CLI",
+      "Antigravity CLI",
+      "Google.AntigravityCLI"
+    ],
+    "aliases": [
+      "agy"
+    ],
+    "detectPaths": [
+      "%LOCALAPPDATA%\\agy\\bin\\agy.exe",
+      "%ProgramFiles%\\Google\\antigravity-cli\\agy.exe",
+      "%LOCALAPPDATA%\\Microsoft\\WinGet\\Links\\agy.exe",
+      "%ProgramFiles%\\WinGet\\Links\\agy.exe"
+    ],
+    "detectPathPatterns": [
+      "%LOCALAPPDATA%\\Microsoft\\WinGet\\Packages\\Google.AntigravityCLI_*\\agy.exe",
+      "%ProgramFiles%\\WinGet\\Packages\\Google.AntigravityCLI_*\\agy.exe"
+    ]
+  },
+  {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "category": "Agents",
+    "commands": [
+      "code"
+    ],
+    "source": "https://code.visualstudio.com/docs/setup/windows",
+    "windows": {
+      "kind": "winget",
+      "package": "Microsoft.VisualStudioCode"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Microsoft VS Code\\Code.exe",
+      "%ProgramFiles%\\Microsoft VS Code\\Code.exe"
+    ],
+    "displayNames": [
+      "Microsoft Visual Studio Code",
+      "Microsoft Visual Studio Code (User)",
+      "Microsoft Visual Studio Code (System)"
+    ]
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "Agents",
+    "commands": [
+      "cursor"
+    ],
+    "source": "https://cursor.com/download",
+    "windows": {
+      "kind": "winget",
+      "package": "Anysphere.Cursor"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Anysphere/Cursor",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\cursor\\Cursor.exe",
+      "%ProgramFiles%\\Cursor\\Cursor.exe"
+    ],
+    "displayNames": [
+      "Cursor",
+      "Cursor (User)",
+      "Cursor (System)"
+    ]
+  },
+  {
+    "id": "windsurf",
+    "name": "Windsurf / Devin Desktop",
+    "category": "Agents",
+    "commands": [
+      "windsurf"
+    ],
+    "source": "https://devin.ai/download",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Windsurf\\Windsurf.exe",
+      "%ProgramFiles%\\Windsurf\\Windsurf.exe",
+      "%LOCALAPPDATA%\\Programs\\Devin Desktop\\Devin Desktop.exe",
+      "%ProgramFiles%\\Devin Desktop\\Devin Desktop.exe"
+    ],
+    "windows": {
+      "kind": "winget",
+      "package": "CognitionAI.DevinDesktop"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/c/CognitionAI/DevinDesktop/3.16.16/CognitionAI.DevinDesktop.installer.yaml",
+    "displayNames": [
+      "Windsurf",
+      "Windsurf (User)",
+      "Devin Desktop",
+      "Devin Desktop (User)"
+    ]
+  },
+  {
+    "id": "antigravity",
+    "name": "Google Antigravity App",
+    "category": "Agents",
+    "commands": [
+      "antigravity"
+    ],
+    "source": "https://antigravity.google/download/",
+    "windows": {
+      "kind": "winget",
+      "package": "Google.Antigravity"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/Antigravity",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Antigravity\\Antigravity.exe",
+      "%ProgramFiles%\\Antigravity\\Antigravity.exe"
+    ],
+    "displayNames": [
+      "Antigravity",
+      "Antigravity (User)",
+      "Google Antigravity",
+      "Google Antigravity (User)"
+    ]
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro IDE",
+    "category": "Agents",
+    "commands": [
+      "kiro"
+    ],
+    "source": "https://kiro.dev/downloads/",
+    "windows": {
+      "kind": "winget",
+      "package": "Amazon.Kiro"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/Amazon/Kiro",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Kiro\\Kiro.exe",
+      "%ProgramFiles%\\Kiro\\Kiro.exe"
+    ],
+    "displayNames": [
+      "Kiro",
+      "Kiro (User)"
+    ]
+  },
+  {
+    "id": "trae",
+    "name": "Trae",
+    "category": "Agents",
+    "commands": [
+      "trae"
+    ],
+    "source": "https://www.trae.ai/download",
+    "windows": {
+      "kind": "winget",
+      "package": "ByteDance.Trae"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/ByteDance/Trae",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Trae\\Trae.exe",
+      "%ProgramFiles%\\Trae\\Trae.exe"
+    ],
+    "displayNames": [
+      "Trae",
+      "Trae (User)"
+    ]
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "category": "Agents",
+    "commands": [
+      "zed"
+    ],
+    "source": "https://zed.dev/docs/windows",
+    "windows": {
+      "kind": "winget",
+      "package": "ZedIndustries.Zed"
+    },
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Zed\\Zed.exe",
+      "%ProgramFiles%\\Zed\\Zed.exe"
+    ],
+    "displayNames": [
+      "Zed",
+      "Zed (User)"
+    ]
+  },
+  {
+    "id": "jetbrains-ai",
+    "name": "JetBrains AI Assistant",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://plugins.jetbrains.com/plugin/22282-jetbrains-ai-assistant"
+  },
+  {
+    "id": "copilot-vscode",
+    "name": "GitHub Copilot for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "GitHub.copilot"
+    },
+    "extensionId": "GitHub.copilot",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "cline-vscode",
+    "name": "Cline for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "saoudrizwan.claude-dev"
+    },
+    "extensionId": "saoudrizwan.claude-dev",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "roo-vscode",
+    "name": "Roo Code for VS Code (legacy)",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://github.com/RooCodeInc/Roo-Code",
+    "extensionId": "RooVeterinaryInc.roo-cline"
+  },
+  {
+    "id": "kilo-vscode",
+    "name": "Kilo Code for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "kilocode.Kilo-Code"
+    },
+    "extensionId": "kilocode.Kilo-Code",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "continue-vscode",
+    "name": "Continue for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=Continue.continue",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "Continue.continue"
+    },
+    "extensionId": "Continue.continue",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "codex-vscode",
+    "name": "OpenAI Codex for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=OpenAI.chatgpt",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "OpenAI.chatgpt"
+    },
+    "extensionId": "OpenAI.chatgpt",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "antigravity-ide",
+    "name": "Google Antigravity IDE",
+    "category": "Agents",
+    "commands": [
+      "antigravity-ide"
+    ],
+    "source": "https://antigravity.google/download/?os=windows",
+    "windows": {
+      "kind": "winget",
+      "package": "Google.AntigravityIDE"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Google/AntigravityIDE",
+    "displayNames": [
+      "Antigravity IDE",
+      "Antigravity IDE (User)",
+      "Google Antigravity IDE",
+      "Google Antigravity IDE (User)"
+    ],
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Antigravity IDE\\Antigravity IDE.exe",
+      "%ProgramFiles%\\Antigravity IDE\\Antigravity IDE.exe"
+    ]
+  },
+  {
+    "id": "codex-desktop",
+    "name": "OpenAI Codex Desktop",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://github.com/openai/codex/issues/40700",
+    "appxName": "OpenAI.Codex"
+  },
+  {
+    "id": "vscode-insiders",
+    "name": "Visual Studio Code Insiders",
+    "category": "Agents",
+    "commands": [
+      "code-insiders"
+    ],
+    "source": "https://code.visualstudio.com/insiders/",
+    "windows": {
+      "kind": "winget",
+      "package": "Microsoft.VisualStudioCode.Insiders"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudioCode/Insiders",
+    "displayNames": [
+      "Microsoft Visual Studio Code Insiders",
+      "Microsoft Visual Studio Code Insiders (User)"
+    ],
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\Microsoft VS Code Insiders\\Code - Insiders.exe",
+      "%ProgramFiles%\\Microsoft VS Code Insiders\\Code - Insiders.exe"
+    ]
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "category": "Agents",
+    "commands": [
+      "codium"
+    ],
+    "source": "https://github.com/VSCodium/vscodium",
+    "windows": {
+      "kind": "winget",
+      "package": "VSCodium.VSCodium"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/v/VSCodium/VSCodium",
+    "displayNames": [
+      "VSCodium",
+      "VSCodium (User)"
+    ],
+    "detectPaths": [
+      "%LOCALAPPDATA%\\Programs\\VSCodium\\VSCodium.exe",
+      "%ProgramFiles%\\VSCodium\\VSCodium.exe"
+    ]
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "category": "Agents",
+    "commands": [
+      "nvim"
+    ],
+    "source": "https://github.com/neovim/neovim",
+    "windows": {
+      "kind": "winget",
+      "package": "Neovim.Neovim"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/n/Neovim/Neovim",
+    "detectPaths": [
+      "%ProgramFiles%\\Neovim\\bin\\nvim.exe"
+    ],
+    "displayNames": [
+      "Neovim"
+    ]
+  },
+  {
+    "id": "sublime-text",
+    "name": "Sublime Text 4",
+    "category": "Agents",
+    "commands": [
+      "subl"
+    ],
+    "source": "https://www.sublimetext.com/docs/command_line.html",
+    "windows": {
+      "kind": "winget",
+      "package": "SublimeHQ.SublimeText.4"
+    },
+    "packageSource": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/SublimeHQ/SublimeText/4",
+    "detectPaths": [
+      "%ProgramFiles%\\Sublime Text\\sublime_text.exe"
+    ],
+    "displayNames": [
+      "Sublime Text",
+      "Sublime Text 4"
+    ]
+  },
+  {
+    "id": "visual-studio",
+    "name": "Microsoft Visual Studio",
+    "category": "Agents",
+    "commands": [
+      "devenv"
+    ],
+    "source": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-skills?view=visualstudio",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\Microsoft Visual Studio\\*\\*\\Common7\\IDE\\devenv.exe",
+      "%ProgramFiles(x86)%\\Microsoft Visual Studio\\*\\*\\Common7\\IDE\\devenv.exe"
+    ],
+    "displayNames": [
+      "Visual Studio Community 20*",
+      "Visual Studio Professional 20*",
+      "Visual Studio Enterprise 20*"
+    ]
+  },
+  {
+    "id": "intellij-idea",
+    "name": "JetBrains IntelliJ IDEA",
+    "category": "Agents",
+    "commands": [
+      "idea64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\IntelliJ IDEA*\\bin\\idea64.exe",
+      "%LOCALAPPDATA%\\Programs\\IntelliJ IDEA*\\bin\\idea64.exe"
+    ],
+    "displayNames": [
+      "IntelliJ IDEA",
+      "IntelliJ IDEA 20*",
+      "IntelliJ IDEA Community Edition 20*",
+      "IntelliJ IDEA Ultimate 20*"
+    ]
+  },
+  {
+    "id": "pycharm",
+    "name": "JetBrains PyCharm",
+    "category": "Agents",
+    "commands": [
+      "pycharm64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\PyCharm*\\bin\\pycharm64.exe",
+      "%LOCALAPPDATA%\\Programs\\PyCharm*\\bin\\pycharm64.exe"
+    ],
+    "displayNames": [
+      "PyCharm",
+      "PyCharm 20*",
+      "PyCharm Community Edition 20*"
+    ]
+  },
+  {
+    "id": "webstorm",
+    "name": "JetBrains WebStorm",
+    "category": "Agents",
+    "commands": [
+      "webstorm64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\WebStorm*\\bin\\webstorm64.exe",
+      "%LOCALAPPDATA%\\Programs\\WebStorm*\\bin\\webstorm64.exe"
+    ],
+    "displayNames": [
+      "WebStorm",
+      "WebStorm 20*"
+    ]
+  },
+  {
+    "id": "phpstorm",
+    "name": "JetBrains PhpStorm",
+    "category": "Agents",
+    "commands": [
+      "phpstorm64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\PhpStorm*\\bin\\phpstorm64.exe",
+      "%LOCALAPPDATA%\\Programs\\PhpStorm*\\bin\\phpstorm64.exe"
+    ],
+    "displayNames": [
+      "PhpStorm",
+      "PhpStorm 20*"
+    ]
+  },
+  {
+    "id": "rider",
+    "name": "JetBrains Rider",
+    "category": "Agents",
+    "commands": [
+      "rider64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\JetBrains Rider*\\bin\\rider64.exe",
+      "%LOCALAPPDATA%\\Programs\\JetBrains Rider*\\bin\\rider64.exe"
+    ],
+    "displayNames": [
+      "JetBrains Rider",
+      "JetBrains Rider 20*"
+    ]
+  },
+  {
+    "id": "goland",
+    "name": "JetBrains GoLand",
+    "category": "Agents",
+    "commands": [
+      "goland64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\GoLand*\\bin\\goland64.exe",
+      "%LOCALAPPDATA%\\Programs\\GoLand*\\bin\\goland64.exe"
+    ],
+    "displayNames": [
+      "GoLand",
+      "GoLand 20*"
+    ]
+  },
+  {
+    "id": "clion",
+    "name": "JetBrains CLion",
+    "category": "Agents",
+    "commands": [
+      "clion64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\CLion*\\bin\\clion64.exe",
+      "%LOCALAPPDATA%\\Programs\\CLion*\\bin\\clion64.exe"
+    ],
+    "displayNames": [
+      "CLion",
+      "CLion 20*"
+    ]
+  },
+  {
+    "id": "datagrip",
+    "name": "JetBrains DataGrip",
+    "category": "Agents",
+    "commands": [
+      "datagrip64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\DataGrip*\\bin\\datagrip64.exe",
+      "%LOCALAPPDATA%\\Programs\\DataGrip*\\bin\\datagrip64.exe"
+    ],
+    "displayNames": [
+      "DataGrip",
+      "DataGrip 20*"
+    ]
+  },
+  {
+    "id": "rubymine",
+    "name": "JetBrains RubyMine",
+    "category": "Agents",
+    "commands": [
+      "rubymine64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\RubyMine*\\bin\\rubymine64.exe",
+      "%LOCALAPPDATA%\\Programs\\RubyMine*\\bin\\rubymine64.exe"
+    ],
+    "displayNames": [
+      "RubyMine",
+      "RubyMine 20*"
+    ]
+  },
+  {
+    "id": "rustrover",
+    "name": "JetBrains RustRover",
+    "category": "Agents",
+    "commands": [
+      "rustrover64"
+    ],
+    "source": "https://support.jetbrains.com/hc/en-us/articles/40502120460946-How-to-start-IDE-from-the-command-line",
+    "detectPathPatterns": [
+      "%ProgramFiles%\\JetBrains\\RustRover*\\bin\\rustrover64.exe",
+      "%LOCALAPPDATA%\\Programs\\RustRover*\\bin\\rustrover64.exe"
+    ],
+    "displayNames": [
+      "RustRover",
+      "RustRover 20*"
+    ]
+  },
+  {
+    "id": "junie-cli",
+    "name": "JetBrains Junie CLI",
+    "category": "Agents",
+    "commands": [
+      "junie"
+    ],
+    "source": "https://junie.jetbrains.com/docs/agent-skills.html"
+  },
+  {
+    "id": "mistral-vibe",
+    "name": "Mistral Vibe CLI",
+    "category": "Agents",
+    "commands": [
+      "vibe"
+    ],
+    "source": "https://docs.mistral.ai/vibe/code/cli/skills"
+  },
+  {
+    "id": "claude-vscode",
+    "name": "Claude Code for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=Anthropic.claude-code",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "Anthropic.claude-code"
+    },
+    "extensionId": "Anthropic.claude-code",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "copilot-chat-vscode",
+    "name": "GitHub Copilot Chat for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "GitHub.copilot-chat"
+    },
+    "extensionId": "GitHub.copilot-chat",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "amazon-q-vscode",
+    "name": "Amazon Q for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "AmazonWebServices.amazon-q-vscode"
+    },
+    "extensionId": "AmazonWebServices.amazon-q-vscode",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "gemini-vscode",
+    "name": "Gemini Code Assist for VS Code",
+    "category": "Agents",
+    "commands": [],
+    "source": "https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist",
+    "windows": {
+      "kind": "vscode-extension",
+      "package": "Google.geminicodeassist"
+    },
+    "extensionId": "Google.geminicodeassist",
+    "dependencies": [
+      "vscode"
+    ]
+  },
+  {
+    "id": "hermes",
+    "name": "Hermes Agent",
+    "category": "Agents",
+    "commands": [
+      "hermes"
+    ],
+    "source": "https://hermesagent.com/docs/user-guide/features/skills",
+    "detectPaths": [
+      "%LOCALAPPDATA%\\hermes\\bin\\hermes.exe",
+      "%LOCALAPPDATA%\\hermes\\bin\\hermes.cmd",
+      "%LOCALAPPDATA%\\hermes\\bin\\hermes.ps1",
+      "%LOCALAPPDATA%\\hermes\\hermes-agent\\venv\\Scripts\\hermes.exe",
+      "%USERPROFILE%\\.hermes\\hermes-agent\\venv\\Scripts\\hermes.exe"
+    ]
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "category": "Agents",
+    "commands": [
+      "openclaw"
+    ],
+    "source": "https://docs.openclaw.ai/skills"
+  },
+  {
+    "id": "devin",
+    "name": "Devin",
+    "category": "Agents",
+    "commands": [
+      "devin"
+    ],
+    "source": "https://docs.windsurf.com/windsurf/cascade/skills"
+  },
+  {
+    "id": "android-studio",
+    "name": "Android Studio",
+    "category": "Agents",
+    "commands": [
+      "studio64"
+    ],
+    "source": "https://developer.android.com/studio",
+    "displayNames": [
+      "Android Studio*"
+    ]
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse IDE",
+    "category": "Agents",
+    "commands": [
+      "eclipse"
+    ],
+    "source": "https://www.eclipse.org/ide/",
+    "displayNames": [
+      "Eclipse IDE*"
+    ]
+  },
+  {
+    "id": "netbeans",
+    "name": "Apache NetBeans",
+    "category": "Agents",
+    "commands": [
+      "netbeans64"
+    ],
+    "source": "https://netbeans.apache.org/",
+    "displayNames": [
+      "Apache NetBeans*"
+    ]
+  },
+  {
+    "id": "notepad-plus-plus",
+    "name": "Notepad++",
+    "category": "Agents",
+    "commands": [
+      "notepad++"
+    ],
+    "source": "https://notepad-plus-plus.org/",
+    "displayNames": [
+      "Notepad++*"
+    ]
+  },
+  {
+    "id": "helix",
+    "name": "Helix",
+    "category": "Agents",
+    "commands": [
+      "hx"
+    ],
+    "source": "https://helix-editor.com/",
+    "displayNames": [
+      "Helix*"
+    ]
+  },
+  {
+    "id": "lapce",
+    "name": "Lapce",
+    "category": "Agents",
+    "commands": [
+      "lapce"
+    ],
+    "source": "https://lapce.dev/",
+    "displayNames": [
+      "Lapce*"
+    ]
+  }
+]

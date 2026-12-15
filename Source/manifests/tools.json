@@ -1,0 +1,418 @@
+[
+  {
+    "id": "git",
+    "name": "Git",
+    "category": "Dependencies",
+    "commands": [
+      "git"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/Git/Git",
+    "windows": {
+      "kind": "winget",
+      "package": "Git.Git"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "git"
+    }
+  },
+  {
+    "id": "gh",
+    "name": "GitHub CLI",
+    "category": "Dependencies",
+    "commands": [
+      "gh"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/g/GitHub/cli",
+    "windows": {
+      "kind": "winget",
+      "package": "GitHub.cli"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "gh"
+    }
+  },
+  {
+    "id": "node",
+    "name": "Node.js LTS",
+    "category": "Dependencies",
+    "commands": [
+      "node"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenJS/NodeJS/LTS",
+    "windows": {
+      "kind": "winget",
+      "package": "OpenJS.NodeJS.LTS"
+    },
+    "wslNotes": "Install a vendor-supported Node.js LTS inside the distribution, then rerun."
+  },
+  {
+    "id": "npm",
+    "name": "npm (bundled with Node.js LTS on Windows)",
+    "category": "Dependencies",
+    "commands": [
+      "npm"
+    ],
+    "dependencies": [
+      "node"
+    ],
+    "wslNotes": "Install alongside a supported Node.js LTS.",
+    "source": "https://nodejs.org/en/download"
+  },
+  {
+    "id": "python",
+    "name": "Python 3",
+    "category": "Dependencies",
+    "commands": [
+      "python",
+      "python3"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Python/Python/3/14",
+    "windows": {
+      "kind": "winget",
+      "package": "Python.Python.3.14"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "python3"
+    }
+  },
+  {
+    "id": "pwsh",
+    "name": "PowerShell 7",
+    "category": "Dependencies",
+    "commands": [
+      "pwsh"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/PowerShell",
+    "windows": {
+      "kind": "winget",
+      "package": "Microsoft.PowerShell"
+    }
+  },
+  {
+    "id": "ripgrep",
+    "name": "ripgrep",
+    "category": "Dependencies",
+    "commands": [
+      "rg"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BurntSushi/ripgrep/MSVC",
+    "windows": {
+      "kind": "winget",
+      "package": "BurntSushi.ripgrep.MSVC"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "ripgrep"
+    }
+  },
+  {
+    "id": "fd",
+    "name": "fd",
+    "category": "Dependencies",
+    "commands": [
+      "fd",
+      "fdfind"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/s/sharkdp/fd",
+    "windows": {
+      "kind": "winget",
+      "package": "sharkdp.fd"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "fd-find"
+    }
+  },
+  {
+    "id": "jq",
+    "name": "jq",
+    "category": "Dependencies",
+    "commands": [
+      "jq"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/jqlang/jq",
+    "windows": {
+      "kind": "winget",
+      "package": "jqlang.jq"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "jq"
+    }
+  },
+  {
+    "id": "7zip",
+    "name": "7-Zip",
+    "category": "Dependencies",
+    "commands": [
+      "7z",
+      "7zz"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/7/7zip/7zip",
+    "windows": {
+      "kind": "winget",
+      "package": "7zip.7zip"
+    },
+    "wsl": {
+      "kind": "apt",
+      "package": "p7zip-full"
+    }
+  },
+  {
+    "id": "uv",
+    "name": "uv",
+    "category": "Dependencies",
+    "commands": [
+      "uv"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/astral-sh/uv",
+    "windows": {
+      "kind": "winget",
+      "package": "astral-sh.uv"
+    }
+  },
+  {
+    "id": "pnpm",
+    "name": "pnpm",
+    "category": "Dependencies",
+    "commands": [
+      "pnpm"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/pnpm/pnpm",
+    "windows": {
+      "kind": "winget",
+      "package": "pnpm.pnpm"
+    }
+  },
+  {
+    "id": "bun",
+    "name": "Bun",
+    "category": "Dependencies",
+    "commands": [
+      "bun"
+    ],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/Oven-sh/Bun",
+    "windows": {
+      "kind": "winget",
+      "package": "Oven-sh.Bun"
+    }
+  },
+  {
+    "id": "vc-runtime",
+    "name": "Visual C++ runtime (x64)",
+    "category": "Dependencies",
+    "commands": [],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VCRedist/2015%2B/x64",
+    "windows": {
+      "kind": "winget",
+      "package": "Microsoft.VCRedist.2015+.x64"
+    },
+    "optional": true,
+    "architecture": "x64"
+  },
+  {
+    "id": "build-tools",
+    "name": "Visual Studio Build Tools",
+    "category": "Dependencies",
+    "commands": [],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/VisualStudio/2022/BuildTools",
+    "windows": {
+      "kind": "winget",
+      "package": "Microsoft.VisualStudio.2022.BuildTools"
+    },
+    "optional": true
+  },
+  {
+    "id": "docker",
+    "name": "Docker Desktop",
+    "category": "Dependencies",
+    "commands": [],
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/d/Docker/DockerDesktop",
+    "windows": {
+      "kind": "winget",
+      "package": "Docker.DockerDesktop"
+    },
+    "optional": true
+  },
+  {
+    "id": "wsl2",
+    "name": "Windows Subsystem for Linux 2",
+    "category": "Dependencies",
+    "commands": [
+      "wsl"
+    ],
+    "source": "https://learn.microsoft.com/en-us/windows/wsl/install",
+    "optional": true
+  },
+  {
+    "id": "rtk",
+    "name": "RTK",
+    "category": "Token",
+    "commands": [
+      "rtk"
+    ],
+    "source": "https://github.com/rtk-ai/rtk",
+    "windows": {
+      "kind": "winget",
+      "package": "rtk-ai.rtk"
+    }
+  },
+  {
+    "id": "pip",
+    "name": "pip",
+    "category": "Dependencies",
+    "commands": [
+      "pip",
+      "pip3"
+    ],
+    "dependencies": [
+      "python"
+    ],
+    "wsl": {
+      "package": "python3-pip",
+      "kind": "apt"
+    },
+    "source": "https://docs.python.org/3/installing/index.html"
+  },
+  {
+    "category": "Security",
+    "name": "Gitleaks",
+    "commands": [
+      "gitleaks"
+    ],
+    "windows": {
+      "package": "Gitleaks.Gitleaks",
+      "kind": "winget"
+    },
+    "source": "https://github.com/gitleaks/gitleaks",
+    "id": "gitleaks"
+  },
+  {
+    "category": "Security",
+    "name": "OSV-Scanner",
+    "commands": [
+      "osv-scanner"
+    ],
+    "windows": {
+      "package": "Google.OSVScanner",
+      "kind": "winget"
+    },
+    "source": "https://github.com/google/osv-scanner",
+    "id": "osv-scanner"
+  },
+  {
+    "source": "https://github.com/yamadashy/repomix",
+    "windows": {
+      "version": "1.19.0",
+      "kind": "npm",
+      "package": "repomix"
+    },
+    "id": "repomix",
+    "name": "Repomix",
+    "dependencies": [
+      "npm"
+    ],
+    "category": "Token",
+    "wsl": {
+      "version": "1.19.0",
+      "kind": "npm",
+      "package": "repomix"
+    },
+    "commands": [
+      "repomix"
+    ],
+    "minNode": 22
+  },
+  {
+    "category": "Reverse Engineering",
+    "name": "ILSpy (.NET assembly browser)",
+    "commands": [
+      "ILSpy"
+    ],
+    "windows": {
+      "package": "icsharpcode.ILSpy",
+      "kind": "winget"
+    },
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/i/icsharpcode/ILSpy",
+    "id": "ilspy"
+  },
+  {
+    "category": "Reverse Engineering",
+    "name": "PE-bear (PE structure viewer)",
+    "commands": [
+      "PE-bear"
+    ],
+    "windows": {
+      "package": "hasherezade.PE-bear",
+      "kind": "winget"
+    },
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/hasherezade/PE-bear/0.7.2",
+    "id": "pe-bear"
+  },
+  {
+    "category": "Reverse Engineering",
+    "name": "Detect It Easy (file identification)",
+    "commands": [
+      "die",
+      "diec"
+    ],
+    "windows": {
+      "package": "horsicq.DIE-engine",
+      "kind": "winget"
+    },
+    "source": "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/horsicq/DIE-engine",
+    "id": "detect-it-easy"
+  },
+  {
+    "id": "ghidra",
+    "source": "https://github.com/NationalSecurityAgency/ghidra",
+    "commands": [
+      "ghidraRun"
+    ],
+    "name": "Ghidra (static code analysis)",
+    "category": "Reverse Engineering"
+  },
+  {
+    "id": "sigcheck",
+    "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/sigcheck",
+    "commands": [
+      "sigcheck",
+      "sigcheck64"
+    ],
+    "name": "Sigcheck (signature and version metadata)",
+    "category": "Reverse Engineering"
+  },
+  {
+    "id": "procmon",
+    "source": "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
+    "commands": [
+      "procmon",
+      "procmon64"
+    ],
+    "name": "Process Monitor (local diagnostics)",
+    "category": "Reverse Engineering"
+  },
+  {
+    "id": "jadx",
+    "source": "https://github.com/skylot/jadx",
+    "name": "JADX (Android DEX inspection)",
+    "category": "Reverse Engineering",
+    "commands": [
+      "jadx",
+      "jadx-gui"
+    ]
+  },
+  {
+    "id": "wabt",
+    "source": "https://github.com/WebAssembly/wabt",
+    "name": "WebAssembly Binary Toolkit",
+    "category": "Reverse Engineering",
+    "commands": [
+      "wasm-objdump",
+      "wasm2wat"
+    ]
+  }
+]

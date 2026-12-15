@@ -1,0 +1,88 @@
+﻿{
+  "Smart": {"items":["git","ripgrep","fd","jq","gh","node","python","uv","7zip","rtk","gitleaks","osv-scanner"]},
+  "Minimal": {
+    "items": [
+      "git",
+      "ripgrep"
+    ]
+  },
+  "Recommended": {
+    "items": [
+      "git",
+      "ripgrep",
+      "fd",
+      "codex"
+    ]
+  },
+  "Token Saver": {
+    "items": [
+      "git",
+      "ripgrep",
+      "fd",
+      "rtk"
+    ]
+  },
+  "Developer": {
+    "items": [
+      "git",
+      "gh",
+      "node",
+      "python",
+      "pip",
+      "uv",
+      "ripgrep",
+      "fd",
+      "jq",
+      "vscode"
+    ]
+  },
+  "Full Stack": {
+    "items": [
+      "git",
+      "gh",
+      "node",
+      "pnpm",
+      "python",
+      "pip",
+      "uv",
+      "ripgrep",
+      "fd",
+      "jq",
+      "vscode",
+      "docker"
+    ]
+  },
+  "UI/UX Designer": {
+    "items": [
+      "git",
+      "node",
+      "pnpm",
+      "ripgrep",
+      "vscode"
+    ]
+  },
+  "Security": {
+    "items": [
+      "git",
+      "ripgrep",
+      "jq",
+      "gitleaks",
+      "osv-scanner"
+    ]
+  },
+  "Enterprise": {
+    "items": [
+      "git",
+      "ripgrep",
+      "pwsh",
+      "jq",
+      "7zip"
+    ]
+  },
+  "Ultimate": {
+    "stageAll": true
+  },
+  "Custom": {
+    "items": []
+  }
+}

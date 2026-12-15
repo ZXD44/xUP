@@ -1,0 +1,24 @@
+@echo off
+setlocal EnableExtensions DisableDelayedExpansion
+set "UAI_SHELL=%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe"
+if exist "%ProgramFiles%\PowerShell\7\pwsh.exe" set "UAI_SHELL=%ProgramFiles%\PowerShell\7\pwsh.exe"
+set "UAI_SELF=%~f0"
+set "UAI_SESSION="
+for /f %%G in ('""%UAI_SHELL%" -NoLogo -NoProfile -NonInteractive -Command "[guid]::NewGuid^(^).ToString^(^)""') do set "UAI_SESSION=AI-Ultimate-%%G"
+if not defined UAI_SESSION exit /b 1
+set "UAI_HOME=%TEMP%\%UAI_SESSION%"
+call :archive extract
+if errorlevel 1 exit /b 1
+"%UAI_SHELL%" -NoLogo -NoProfile -ExecutionPolicy RemoteSigned -File "%UAI_HOME%\SETUP.ps1" %*
+set "UAI_EXIT=%ERRORLEVEL%"
+call :archive clean
+if errorlevel 1 echo Warning: temporary files remain at "%UAI_HOME%" 1>&2
+exit /b %UAI_EXIT%
+
+:archive
+set "UAI_OPERATION=%1"
+"%UAI_SHELL%" -NoLogo -NoProfile -NonInteractive -Command "@@ARCHIVE_SCRIPT@@"
+exit /b %ERRORLEVEL%
+
+::UAI-ARCHIVE
+@@DATA@@
