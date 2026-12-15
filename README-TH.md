@@ -1,75 +1,107 @@
-# xUP `v0.0.1`
+<div align="center">
 
-> **ตัวติดตั้งสภาพแวดล้อม AI แบบไฟล์เดียวจบ (Windows & WSL2)** — ติดตั้ง อัปเดต ตรวจสอบ และจัดการ AI Agents, เครื่องมือ CLI และสกิลกว่า 54 รายการผ่าน [INSTALL.bat](INSTALL.bat)
+<h1>xUP</h1>
 
-[![Version](https://img.shields.io/badge/version-0.0.1-06b6d4?style=flat-square)](#)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20WSL2-0078d4?style=flat-square)](#)
-[![Author](https://img.shields.io/badge/author-ZirconX%20(ZXD44)-181717?style=flat-square&logo=github)](https://github.com/ZXD44)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+<p><strong>ตัวติดตั้งเครื่องมือ AI และ Dev Environment แบบไฟล์เดียวจบ สำหรับ Windows & WSL2</strong></p>
 
-[English README](README.md)
+<p>
+  <img src="https://img.shields.io/badge/version-0.0.1-06b6d4?style=for-the-badge" alt="Version 0.0.1" />
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%7C%20WSL2-0078d4?style=for-the-badge" alt="Windows & WSL2" />
+  <img src="https://img.shields.io/badge/by-ZirconX%20(ZXD44)-181717?style=for-the-badge&logo=github" alt="ZirconX" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" /></a>
+</p>
 
----
+<p>
+  <a href="#-เริ่มใช้งานใน-3-ขั้นตอน">เริ่มใช้งาน</a> •
+  <a href="#-เมนูหลักทำอะไรได้บ้าง">เมนูหลัก</a> •
+  <a href="#-คำสั่งลัดผ่าน-cli">คำสั่ง CLI</a> •
+  <a href="README.md">English</a>
+</p>
 
-## จุดเด่น
-
-- **ไฟล์เดียวพกพาสะดวก**: คัดลอกเฉพาะ [INSTALL.bat](INSTALL.bat) ไปวางเครื่องไหนก็รันได้ทันทีบน Windows 10/11
-- **UI ข้อความสไตล์ Linux**: เมนูเทอร์มินัลอ่านง่าย (`::`, `├─`, `└─`, `zxd44@xUP:~$`) ไม่มีกรอบเส้นขวาเบี้ยวกับสระภาษาไทย
-- **SmartInstall / SmartUpdate**: ตรวจจับเอเจนต์ในเครื่องอัตโนมัติ (`agy`, Codex CLI, Hermes ฯลฯ) พร้อมติดตั้งเครื่องมือ 12 รายการและสกิลทั้งหมด
-- **ปลอดภัยและตรวจสอบได้**:
-  - ตรวจ **SHA-256** ของไฟล์บีบอัดภายในก่อนแตกไฟล์ทุกครั้ง
-  - สแกนด้วย **Microsoft Defender** ก่อนติดตั้งหรืออัปเดต
-  - รองรับ `-DryRun` จำลองการทำงานก่อนแก้ไขจริง
-  - เก็บไฟล์ที่ผู้ใช้แก้ไขเองไว้ และมีระบบ **Backup / Restore**
-- **รองรับ WSL2**: ติดตั้ง Ubuntu/Debian และเครื่องมือผ่าน APT/npm ได้
+</div>
 
 ---
 
-## เริ่มใช้งานด่วน
+## ทำไมต้อง xUP?
 
-1. คัดลอก **[INSTALL.bat](INSTALL.bat)** ไปวางในโฟลเดอร์ที่ต้องการ
-2. ดับเบิลคลิกเพื่อเปิดเมนู หรือรันผ่าน PowerShell / Windows Terminal:
+ลงเครื่องใหม่ทีไร ต้องมานั่งไล่ลง Git, Node, ripgrep, Codex CLI แล้วก็ต้องมานั่งก๊อปปี้ Skills / Rules ใส่ทีละโปรแกรมให้วุ่นวาย — **xUP** รวมทุกอย่างไว้ในไฟล์ **[INSTALL.bat](INSTALL.bat)** ไฟล์เดียว
 
-| เมนู | คำสั่ง | หน้าที่ |
-|---|---|---|
-| `1` | **install** | ติดตั้งชุดครบ 12 เครื่องมือ + เปิดสกิลทั้งหมด (แนะนำ) |
-| `2` | **uninstall** | แสดงรายการและถอนสิ่งที่ตัวติดตั้งดูแล (เก็บไฟล์ผู้ใช้ไว้) |
-| `3` | **update** | อัปเดตแพ็กเกจ, สกิล, เอเจนต์ที่ WinGet ยืนยันได้ และ `agy` |
-| `4` | **doctor** | ตรวจสภาพเครื่องและเลือกซ่อมแซม |
-| `5` | **list** | ดูโปรแกรม เอเจนต์ และพาธสกิลที่ตรวจพบ |
-| `6` | **custom** | เลือกติดตั้งแพ็กเกจเอง |
-| `7` | **backup** | สำรอง หรือ กู้คืนการตั้งค่า |
-| `8` | **advanced** | เมนูขั้นสูง 24 รายการ (โปรไฟล์, MCP, WSL2, RE tools) |
-| `P` | **ponytail** | ติดตั้ง/อัปเดตสกิล Ponytail ให้ทุกเอเจนต์ที่รองรับ |
-| `C` | **caveman** | ตั้งค่าความสั้นของคำตอบ (`Normal` / `Smart` / `Ultra`) |
-| `9` | **scan** | สแกนตัวติดตั้งด้วย Microsoft Defender |
+- **โหลดไฟล์เดียวจบ** — ก๊อปไปวางเครื่องไหนก็ดับเบิลคลิกเปิดใช้ได้เลย
+- **หน้าตาแบบ Linux CLI** — เมนูข้อความอ่านง่าย สีชัด ไม่มีกรอบเส้นขวาที่ชอบเพี้ยนกับสระภาษาไทย
+- **สแกนเครื่องให้อัตโนมัติ** — เจอโปรแกรมไหน (`agy`, Codex CLI, Hermes ฯลฯ) ก็จัดวางสกิลให้ถูกที่ทันที
+- **ปลอดภัยไว้ก่อน** — ตรวจ SHA-256 ของแพ็กเกจในตัวก่อนแตกไฟล์ มีสแกน Microsoft Defender และโหมด `-DryRun` ให้ดูผลก่อนลงจริง
+- **ถอนออกสะอาด ไม่ทับของเดิม** — ไฟล์ที่คุณแก้เองจะถูกเก็บไว้ให้ พร้อมระบบ Backup / Restore
 
-### ตัวอย่างคำสั่ง CLI
+---
+
+## 🚀 เริ่มใช้งานใน 3 ขั้นตอน
+
+1. ดาวน์โหลด **[INSTALL.bat](https://github.com/ZXD44/xUP/releases/latest)** (หรือใช้ไฟล์จากโฟลเดอร์นี้)
+2. **ดับเบิลคลิก** เปิดขึ้นมา (หรือรัน `.\INSTALL.bat` ใน Windows Terminal / PowerShell)
+3. พิมพ์ **`1`** แล้วกด Enter เพื่อติดตั้งชุดเครื่องมือ 12 ตัวพร้อมสกิลทั้งหมด
+
+> [!TIP]
+> อยากลองดูก่อนว่าตัวติดตั้งจะทำอะไรบ้างโดยยังไม่แก้เครื่องจริง ให้รัน:
+> `.\INSTALL.bat -Action SmartInstall -DryRun`
+
+---
+
+## 📋 เมนูหลักทำอะไรได้บ้าง
+
+| กด | คำสั่ง | ใช้ทำอะไร |
+| :---: | :--- | :--- |
+| **`1`** | **Install** | ลงชุดเครื่องมือหลัก 12 รายการ + เปิดใช้สกิลทั้งหมด (แนะนำสำหรับเครื่องใหม่) |
+| **`2`** | **Uninstall** | ดูรายการและถอนเฉพาะสิ่งที่ xUP ติดตั้งให้ (ไม่ยุ่งกับไฟล์ที่คุณแก้เอง) |
+| **`3`** | **Update** | อัปเดตเครื่องมือ สกิล และเอเจนต์ในเครื่องให้เป็นเวอร์ชันล่าสุด |
+| **`4`** | **Doctor** | เช็กสภาพเครื่อง ดูว่ามีตัวไหนพังหรือหาย แล้วกดซ่อมได้ทันที |
+| **`5`** | **List** | ดูว่าในเครื่องมีเอเจนต์อะไรบ้าง และสกิลถูกวางไว้ที่โฟลเดอร์ไหน |
+| **`6`** | **Custom** | เลือกจิ้มลงเฉพาะตัวที่อยากได้ |
+| **`7`** | **Backup** | สำรองหรือกู้คืนไฟล์ตั้งค่าและประวัติการติดตั้ง |
+| **`8`** | **Advanced** | เมนูขั้นสูง 24 อย่าง (เลือกโปรไฟล์, MCP, WSL2, เครื่องมือวิเคราะห์ไฟล์) |
+| **`P`** | **Ponytail** | ลงหรืออัปเดตสกิล Ponytail (ช่วยเขียนโค้ดให้กระชับ) ให้ทุกเอเจนต์ |
+| **`C`** | **Caveman** | ปรับระดับความสั้นของคำตอบ AI (`Normal` / `Smart` / `Ultra`) |
+| **`9`** | **Scan** | สแกนไฟล์ตัวติดตั้งด้วย Microsoft Defender |
+
+---
+
+## ⚡ คำสั่งลัดผ่าน CLI
+
+ถ้าชอบพิมพ์คำสั่งตรงๆ ใน Terminal ก็เรียกใช้งานได้เหมือนกัน:
 
 ```powershell
+# เช็กว่าในเครื่องมี AI Agent ตัวไหนบ้าง
 .\INSTALL.bat -Action Inventory
+
+# จำลองการติดตั้งชุดแนะนำดูก่อน
 .\INSTALL.bat -Action SmartInstall -DryRun
-.\INSTALL.bat -Action SmartUpdate -DryRun
+
+# ลงเฉพาะบางตัว เช่น git กับ ripgrep
+.\INSTALL.bat -Action Install -Item git,ripgrep -Consent
+
+# ลงสกิล Ponytail ให้ทุกเอเจนต์ที่มี
 .\INSTALL.bat -Action Ponytail -Consent
-.\INSTALL.bat -Action Scan
+
+# ติดตั้ง Ubuntu บน WSL2
 .\INSTALL.bat -Action InstallWsl -Distro Ubuntu -DryRun
 ```
 
 ---
 
-## การพัฒนาต่อจากซอร์ส
+## 🛠️ สำหรับคนอยากแก้โค้ดต่อ
 
-แก้ไขโค้ดในโฟลเดอร์ `Source/` แล้วสั่ง build ใหม่ด้วย:
+โค้ดทั้งหมดอยู่ในโฟลเดอร์ `Source/` แก้เสร็จแล้วสั่ง build ไฟล์ `INSTALL.bat` ใหม่ได้เลย:
 
 ```powershell
 .\Source\build\Build.ps1
 ```
 
-อ่านรายละเอียดเชิงลึกทั้งหมดได้ที่ [Source/README-TH.md](Source/README-TH.md) และ [Source/reports/SKILLS.md](Source/reports/SKILLS.md)
+ดูรายละเอียดเชิงลึกเพิ่มเติมได้ที่ [คู่มือซอร์ส (TH)](Source/README-TH.md) หรือ [รายการสกิลทั้งหมด](Source/reports/SKILLS.md)
 
 ---
 
-## เครดิต
+<div align="center">
 
 พัฒนาโดย **ZirconX** ([github.com/ZXD44](https://github.com/ZXD44))  
-เผยแพร่ภายใต้สัญญาอนุญาต [MIT License](LICENSE)
+เผยแพร่ภายใต้ [MIT License](LICENSE)
+
+</div>
