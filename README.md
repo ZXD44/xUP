@@ -1,133 +1,107 @@
-# xUP `v0.0.1`
+<div align="center">
 
-> **One-file Windows & WSL2 AI Environment Installer** — install, configure, update, and verify AI coding agents, CLI tools, and 54+ curated skills from a single portable [INSTALL.bat](INSTALL.bat).
+<h1>xUP</h1>
 
-[![Version](https://img.shields.io/badge/version-0.0.1-06b6d4?style=flat-square)](#)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20WSL2-0078d4?style=flat-square)](#)
-[![Shell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207+-5391fe?style=flat-square)](#)
-[![Author](https://img.shields.io/badge/author-ZirconX%20(ZXD44)-181717?style=flat-square&logo=github)](https://github.com/ZXD44)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+<p><strong>ตัวติดตั้งเครื่องมือ AI และ Dev Environment แบบไฟล์เดียวจบ สำหรับ Windows & WSL2</strong></p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/version-0.0.1-06b6d4?style=for-the-badge" alt="Version 0.0.1" />
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20%7C%20WSL2-0078d4?style=for-the-badge" alt="Windows & WSL2" />
+  <img src="https://img.shields.io/badge/by-ZirconX%20(ZXD44)-181717?style=for-the-badge&logo=github" alt="ZirconX" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" /></a>
+</p>
 
-## Features
+<p>
+  <a href="#-เริ่มใช้งานใน-3-ขั้นตอน">เริ่มใช้งาน</a> •
+  <a href="#-เมนูหลักทำอะไรได้บ้าง">เมนูหลัก</a> •
+  <a href="#-คำสั่งลัดผ่าน-cli">คำสั่ง CLI</a> •
+  <a href="#%EF%B8%8F-สำหรับคนอยากแก้โค้ดต่อ">สำหรับนักพัฒนา</a>
+</p>
 
-- **Single-File Portable Launcher**: Copy [INSTALL.bat](INSTALL.bat) anywhere on Windows 10/11 and double-click to launch.
-- **Linux-Style Terminal UI**: Clean, distraction-free CLI menu (`::`, `├─`, `└─`, `zxd44@xUP:~$`) with Thai interactive prompts and color-coded status.
-- **Smart Discovery & Setup (`SmartInstall` / `SmartUpdate`)**: Automatically detects installed AI agents (`agy` / Antigravity CLI, Codex CLI, Hermes Agent, etc.), installs the 12-tool Smart profile, and enables verified text skills.
-- **54+ Curated Skills & Profiles**: Includes coding, UI/UX, debugging, security, `caveman` (token-saving responses), and `ponytail` (YAGNI/code simplification) skills.
-- **Integrity & Safety First**:
-  - Embedded archive verified via **SHA-256** before extraction.
-  - **Microsoft Defender** pre-flight scan option (`[9]` or `-Action Scan`).
-  - **Dry-Run** (`-DryRun`) previews every change before touching disk.
-  - Preserves user-edited configs and supports snapshot **Backup / Restore** with integrity checks.
-- **WSL2 Support**: Bootstrap Ubuntu/Debian distros and install Linux CLI packages via APT/npm.
+</div>
 
 ---
 
-## Quick Start
+## ทำไมต้อง xUP?
 
-### Interactive Mode (Recommended)
-1. Download or copy **[INSTALL.bat](INSTALL.bat)** to any folder.
-2. Double-click `INSTALL.bat` (or run `.\INSTALL.bat` in PowerShell / Windows Terminal).
-3. Choose an option from the menu:
+ลงเครื่องใหม่ทีไร ต้องมานั่งไล่ลง Git, Node, ripgrep, Codex CLI แล้วก็ต้องมานั่งก๊อปปี้ Skills / Rules ใส่ทีละโปรแกรมให้วุ่นวาย — **xUP** รวมทุกอย่างไว้ในไฟล์ **[INSTALL.bat](INSTALL.bat)** ไฟล์เดียว
 
-| Key | Action | Description |
-|---|---|---|
-| `1` | **Install** | Install the 12-tool Smart profile + all bundled skills |
-| `2` | **Uninstall** | Review and remove installer-managed packages & skills |
-| `3` | **Update** | Update managed packages, global skills, WinGet agents & `agy` |
-| `4` | **Doctor** | Check machine state and repair broken installations |
-| `5` | **List** | View detected agents, packages, and managed skill paths |
-| `6` | **Custom** | Pick individual packages to install |
-| `7` | **Backup** | Snapshot or restore configuration and install state |
-| `8` | **Advanced** | Full 24-item advanced menu (profiles, MCP, WSL2, RE tools) |
-| `P` | **Ponytail** | Install/update the `ponytail` skill across supported agents |
-| `C` | **Caveman** | Configure response brevity (`Normal` / `Smart` / `Ultra`) |
-| `9` | **Scan** | Run Microsoft Defender scan on the launcher & runtime |
+- **โหลดไฟล์เดียวจบ** — ก๊อปไปวางเครื่องไหนก็ดับเบิลคลิกเปิดใช้ได้เลย
+- **หน้าตาแบบ Linux CLI** — เมนูข้อความอ่านง่าย สีชัด ไม่มีกรอบเส้นขวาที่ชอบเพี้ยนกับสระภาษาไทย
+- **สแกนเครื่องให้อัตโนมัติ** — เจอโปรแกรมไหน (`agy`, Codex CLI, Hermes ฯลฯ) ก็จัดวางสกิลให้ถูกที่ทันที
+- **ปลอดภัยไว้ก่อน** — ตรวจ SHA-256 ของแพ็กเกจในตัวก่อนแตกไฟล์ มีสแกน Microsoft Defender และโหมด `-DryRun` ให้ดูผลก่อนลงจริง
+- **ถอนออกสะอาด ไม่ทับของเดิม** — ไฟล์ที่คุณแก้เองจะถูกเก็บไว้ให้ พร้อมระบบ Backup / Restore
 
-### CLI Automation
+---
+
+## 🚀 เริ่มใช้งานใน 3 ขั้นตอน
+
+1. ดาวน์โหลด **[INSTALL.bat](https://github.com/ZXD44/xUP/releases/latest)** (หรือใช้ไฟล์จากโฟลเดอร์นี้)
+2. **ดับเบิลคลิก** เปิดขึ้นมา (หรือรัน `.\INSTALL.bat` ใน Windows Terminal / PowerShell)
+3. พิมพ์ **`1`** แล้วกด Enter เพื่อติดตั้งชุดเครื่องมือ 12 ตัวพร้อมสกิลทั้งหมด
+
+> [!TIP]
+> อยากลองดูก่อนว่าตัวติดตั้งจะทำอะไรบ้างโดยยังไม่แก้เครื่องจริง ให้รัน:
+> `.\INSTALL.bat -Action SmartInstall -DryRun`
+
+---
+
+## 📋 เมนูหลักทำอะไรได้บ้าง
+
+| กด | คำสั่ง | ใช้ทำอะไร |
+| :---: | :--- | :--- |
+| **`1`** | **Install** | ลงชุดเครื่องมือหลัก 12 รายการ + เปิดใช้สกิลทั้งหมด (แนะนำสำหรับเครื่องใหม่) |
+| **`2`** | **Uninstall** | ดูรายการและถอนเฉพาะสิ่งที่ xUP ติดตั้งให้ (ไม่ยุ่งกับไฟล์ที่คุณแก้เอง) |
+| **`3`** | **Update** | อัปเดตเครื่องมือ สกิล และเอเจนต์ในเครื่องให้เป็นเวอร์ชันล่าสุด |
+| **`4`** | **Doctor** | เช็กสภาพเครื่อง ดูว่ามีตัวไหนพังหรือหาย แล้วกดซ่อมได้ทันที |
+| **`5`** | **List** | ดูว่าในเครื่องมีเอเจนต์อะไรบ้าง และสกิลถูกวางไว้ที่โฟลเดอร์ไหน |
+| **`6`** | **Custom** | เลือกจิ้มลงเฉพาะตัวที่อยากได้ |
+| **`7`** | **Backup** | สำรองหรือกู้คืนไฟล์ตั้งค่าและประวัติการติดตั้ง |
+| **`8`** | **Advanced** | เมนูขั้นสูง 24 อย่าง (เลือกโปรไฟล์, MCP, WSL2, เครื่องมือวิเคราะห์ไฟล์) |
+| **`P`** | **Ponytail** | ลงหรืออัปเดตสกิล Ponytail (ช่วยเขียนโค้ดให้กระชับ) ให้ทุกเอเจนต์ |
+| **`C`** | **Caveman** | ปรับระดับความสั้นของคำตอบ AI (`Normal` / `Smart` / `Ultra`) |
+| **`9`** | **Scan** | สแกนไฟล์ตัวติดตั้งด้วย Microsoft Defender |
+
+---
+
+## ⚡ คำสั่งลัดผ่าน CLI
+
+ถ้าชอบพิมพ์คำสั่งตรงๆ ใน Terminal ก็เรียกใช้งานได้เหมือนกัน:
 
 ```powershell
-# Preview SmartInstall without making changes
-.\INSTALL.bat -Action SmartInstall -DryRun
-
-# Discover local agents and tools
+# เช็กว่าในเครื่องมี AI Agent ตัวไหนบ้าง
 .\INSTALL.bat -Action Inventory
 
-# Install a specific profile
-.\INSTALL.bat -Action Install -Profile Recommended -Consent
+# จำลองการติดตั้งชุดแนะนำดูก่อน
+.\INSTALL.bat -Action SmartInstall -DryRun
 
-# Install specific packages
-.\INSTALL.bat -Action Install -Item git,ripgrep -DryRun
+# ลงเฉพาะบางตัว เช่น git กับ ripgrep
+.\INSTALL.bat -Action Install -Item git,ripgrep -Consent
 
-# Enable a skill for Codex in a project
-.\INSTALL.bat -Action Enable -Item focused-debugging -Agent codex -Scope Project -ProjectPath "C:\work\my-app" -Consent
+# ลงสกิล Ponytail ให้ทุกเอเจนต์ที่มี
+.\INSTALL.bat -Action Ponytail -Consent
 
-# WSL2 setup
+# ติดตั้ง Ubuntu บน WSL2
 .\INSTALL.bat -Action InstallWsl -Distro Ubuntu -DryRun
 ```
 
 ---
 
-## Profiles
+## 🛠️ สำหรับคนอยากแก้โค้ดต่อ
 
-| Profile | Core Selection |
-|---|---|
-| `Smart` | 12-tool curated developer & AI CLI suite (default) |
-| `Minimal` | Git, ripgrep |
-| `Recommended` | Git, ripgrep, fd, Codex CLI |
-| `Token Saver` | Git, ripgrep, fd, RTK |
-| `Developer` | Runtimes, common CLI tools, VS Code |
-| `Full Stack` | Developer + pnpm (+ optional Docker Desktop) |
-| `UI/UX Designer` | Node.js, pnpm, VS Code, search tools |
-| `Security` | Git, ripgrep, jq, Gitleaks, OSV-Scanner |
-| `Enterprise` | Git, ripgrep, PowerShell 7, jq, 7-Zip |
-| `Ultimate` | Stages supported WinGet/npm installers & bundled content |
-
----
-
-## Project Structure
-
-```text
-.
-├── INSTALL.bat           # Standalone SHA-256 verified self-extracting launcher
-├── README.md             # English documentation
-├── README-TH.md          # Thai documentation (คู่มือภาษาไทย)
-├── LICENSE               # MIT License
-└── Source/
-    ├── SETUP.ps1         # Main CLI & action entry point
-    ├── core/             # Menu.ps1, Smart.ps1, Packages.ps1, Content.ps1, State.ps1
-    ├── build/            # Build.ps1, Archive.ps1, Launcher.bat.in
-    ├── manifests/        # agents.json, tools.json, content.json
-    ├── adapters/         # Agent config destination mappings
-    ├── profiles/         # Profile definitions
-    ├── skills/           # 54+ bundled SKILL.md modules
-    ├── rules/            # Lean engineering rules
-    ├── security/         # Defender scan integration
-    ├── launchers/        # Legacy direct .bat shortcuts
-    ├── reports/          # Compatibility, skill catalog, research & test reports
-    └── tests/            # Installer, Content & Standalone verification suites
-```
-
----
-
-## Building from Source
-
-After editing any file inside `Source/`, regenerate `INSTALL.bat` and run the verification suite:
+โค้ดทั้งหมดอยู่ในโฟลเดอร์ `Source/` แก้เสร็จแล้วสั่ง build ไฟล์ `INSTALL.bat` ใหม่ได้เลย:
 
 ```powershell
 .\Source\build\Build.ps1
-powershell -NoProfile -File .\Source\tests\Installer.Tests.ps1
-powershell -NoProfile -File .\Source\tests\Content.Tests.ps1
-powershell -NoProfile -File .\Source\tests\Standalone.Tests.ps1
 ```
 
-For full technical details, see [Source/README.md](Source/README.md), [Skill Catalog](Source/reports/SKILLS.md), and [Compatibility Matrix](Source/reports/COMPATIBILITY.md).
+ดูรายละเอียดเชิงลึกเพิ่มเติมได้ที่ [คู่มือซอร์ส (TH)](Source/README-TH.md) หรือ [รายการสกิลทั้งหมด](Source/reports/SKILLS.md)
 
 ---
 
-## Credits
+<div align="center">
 
-Created and maintained by **ZirconX** ([github.com/ZXD44](https://github.com/ZXD44)).
-Licensed under the [MIT License](LICENSE).
+พัฒนาโดย **ZirconX** ([github.com/ZXD44](https://github.com/ZXD44))  
+เผยแพร่ภายใต้ [MIT License](LICENSE)
+
+</div>
